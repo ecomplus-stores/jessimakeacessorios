@@ -105,16 +105,6 @@
       "sort": "sales"
     },
     {
-      "type": "collection-shelf",
-      "shuffle": true,
-      "limit": 24,
-      "page": 2,
-      "collection_id": "69f8f9d65cf40d160896d7a9:categories:NOVIDADES:/novidades",
-      "sort": "sales",
-      "title": "Produtos em Alta",
-      "link": "https://www.jessimake.com.br/meu-primeiro-pedido"
-    },
-    {
       "type": "banner-slider",
       "autoplay": 9000,
       "full_width": false,
