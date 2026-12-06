@@ -35,6 +35,16 @@
       "enabled": true
     },
     {
+      "type": "collection-shelf",
+      "shuffle": false,
+      "limit": 24,
+      "page": 1,
+      "collection_id": "6b119511568e8331256a0aba:categories:NATAL JESSI MAKE:/natal-jessi-make",
+      "sort": "views",
+      "title": "Promoção de Natal",
+      "link": "https://www.jessimake.com.br//natal-jessi-make"
+    },
+    {
       "page": 1,
       "title": "Novidades ",
       "shuffle": false,
